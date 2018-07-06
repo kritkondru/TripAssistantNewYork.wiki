@@ -1,7 +1,7 @@
 # Home Page
-Consists of all the best places to visit in New York And a button which when clicked on redirects us to another page about that attraction.
+TripAssistantNewYork home page shows all the best places to visit in New York and a button which when clicked,redirects us to another page about that attraction.
 ![homepage](https://github.com/kritkondru/TripAssistantNewYork/blob/master/HomePage.JPG)
 
 # AttractionPage
-Consists of all the information about the attraction, Accommodation details ,Restaurants in the vicinity and best mode of transport to get to the location.
+TripAssistantNewYork attraction page displays all the information about the attraction,stay and rentals,restaurants in the vicinity,best mode of transport to get to the location and estimated cost of the trip for per person per day.
 ![Atrtaction Page](https://github.com/kritkondru/TripAssistantNewYork/blob/master/AttractionPage.JPG)
